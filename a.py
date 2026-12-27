@@ -8,3 +8,7 @@ def recommend_menu():
 if __name__ == "__main__":
     print(greet("A"))
     print(recommend_menu())
+
+    # ㅇ아아아앙
+
+print('13')
